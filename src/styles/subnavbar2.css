@@ -1,0 +1,81 @@
+.subnavbar2 {
+  background-color: #111;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #222;
+  border-bottom: 1px solid #222;
+}
+
+.subnav2-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.subnav2-links a,
+.dropdown2-title {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.subnav2-links a:hover,
+.dropdown2-title:hover {
+  color: #ff4081;
+}
+
+/* --- Dropdown --- */
+.dropdown2 {
+  position: relative;
+}
+
+.dropdown2-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #1a1a1a;
+  border-radius: 10px;
+  list-style: none;
+  padding: 10px 0;
+  min-width: 200px;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.dropdown2-menu li {
+  padding: 10px 20px;
+}
+
+.dropdown2-menu li span {
+  font-weight: 600;
+  color: #fff;
+}
+
+.dropdown2-menu li a {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  transition: color 0.3s;
+}
+
+.dropdown2-menu li a:hover {
+  color: #ff4081;
+}
+
+/* Submenú dentro del dropdown */
+.dropdown2-submenu {
+  list-style: none;
+  margin-left: 20px;
+  border-left: 2px solid #ff4081;
+  padding-left: 12px;
+  margin-top: 6px;
+}
+
+.dropdown2-submenu li {
+  padding: 6px 0;
+}
